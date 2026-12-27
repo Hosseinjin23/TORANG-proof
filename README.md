@@ -10,10 +10,12 @@ Copyright © 2026 Hossein Tazarvi. All rights reserved.
 
 ## What TORANG is
 
-TORANG is an offline AI assistant for business dashboards. It sits inside Microsoft Power BI as a custom visual,
-answers questions about the dashboard's data in English and Persian, explains why numbers changed, forecasts the
-coming weeks, and exports meeting-ready PowerPoint and PDF reports. Everything runs on the user's own computer,
-so no data leaves the organisation.
+TORANG is an offline AI assistant for analytics and business dashboards. It runs as a Microsoft Power BI custom
+visual and standalone browser app, answers questions in English and Persian, explains drivers and period changes,
+supports campaign evaluation (including natural-log Difference-in-Differences), forecasts with statistical and
+pretrained models, runs SQL/Python step-by-step analysis, connects to local data feeds and databases (SQL Server
+and Trino), handles offline voice input (Whisper), and exports meeting-ready PowerPoint, PDF, and Excel packs.
+Everything runs locally on the user's own machine so no data leaves the organisation.
 
 The name comes from *Tazarv* (تذرو), the Persian word for the pheasant.
 
@@ -31,6 +33,7 @@ Verify it at https://opentimestamps.org.
 | Version | Date | Fingerprint file | Timestamp proof |
 | --- | --- | --- | --- |
 | 1.0 | 2026-10-10 | proofs/fingerprint_2026-10-10_1214.txt | proofs/fingerprint_2026-10-10_1214.txt.ots |
+| 7.0.0 (v11) | 2026-12-27 | proofs/fingerprint_2026-12-27_1035.txt | proofs/fingerprint_2026-12-27_1035.txt.ots |
 
 ## Licence
 

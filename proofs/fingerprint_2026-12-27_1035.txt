@@ -1,0 +1,7 @@
+TORANG - proof of authorship
+Author: Hossein Tazarvi
+Version: 7.0.0 (update 52)
+Date: 2026-12-27 10:35 +03:30
+Git commit: 6bac114afb1adb66bede7894a2d35780c24ef0c3
+Files: 301
+Manifest SHA-256: 09F5D4F1DD4933B53D9946BF2854A1B5BDD62353DCABDA089383D9802A7FAD4A
